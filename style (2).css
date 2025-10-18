@@ -1,0 +1,65 @@
+body {
+  background-color: lightblue;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 20px;
+  max-width: 600px;
+  margin: auto;
+}
+
+h1 {
+  color: #000;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  background-color: white;
+  color: black;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button {
+  padding: 8px 15px;
+  cursor: pointer;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+ul li {
+  width: 250px;
+  min-height: 50px;
+  padding: 10px;
+  border: 1px solid black;
+  margin: 10px auto;
+  background-color: white;
+  text-align: left;
+  color: black;
+  list-style-type: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+@media (max-width: 500px) {
+  form {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  input, button {
+    width: 100%;
+  }
+
+  ul li {
+    width: 90%;
+  }
+}
